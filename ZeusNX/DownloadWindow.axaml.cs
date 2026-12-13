@@ -195,7 +195,7 @@ public partial class DownloadWindow : Window
                 switch (MainWindow.platform)
                 {
                     case "windows":
-                        rp = Path.Combine("C:", "ProgramData", endingDir);
+                        rp = Path.Combine("%systemdrive%", "ProgramData", endingDir);
                         break;
                     case "osx":
                         rp = "/" + Path.Combine("Users", "Shared", endingDir);
@@ -362,7 +362,7 @@ public partial class DownloadWindow : Window
                 switch (MainWindow.platform)
                 {
                     case "windows":
-                        installPath = Path.Combine("C:", "ProgramData", gmName, "Cache", "runtimes", "zarfa").Replace("zarfa", "");
+                        installPath = Path.Combine("%systemdrive%", "ProgramData", gmName, "Cache", "runtimes", "zarfa").Replace("zarfa", "");
                         break;
                     case "osx":
                         installPath = "/" + Path.Combine("Users", "Shared", gmName, "Cache", "runtimes", "zarfa").Replace("zarfa", "");
